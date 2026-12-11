@@ -11,29 +11,25 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠔⠲⣤⡞⠛⠂⠀⠀⠀⠀⢻⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣾⣿⠇⠀⠀⠀⢠⡟⠀⠀⠀⠀⠐⠛⢳⣤⠖⠢⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠙⢦⡀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣼⣿⠏⠀⠀⢀⣴⠋⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⠷⣤⣀⠀⠀⢀⣠⣴⠿⠛⠀⣀⣤⠶⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠛⠿⠿⠶⠶⠚⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠛⠿⠿⠶⠶⠚⠛⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ```
 
 <div align="center">
 
-$$\Huge\sf\color{#9CA3AF}\textbf{DEEPAK}\;\color{#DC2626}\textbf{JADHAV}$$
+# Deepak Jadhav
 
-**月読** &nbsp;$\color{#6E7681}\texttt{·}$&nbsp; $\small\color{#8B949E}\texttt{AI / ML SYSTEMS}$ &nbsp;$\color{#6E7681}\texttt{·}$&nbsp; $\small\color{#8B949E}\texttt{ASYNC BACKENDS}$ &nbsp;$\color{#6E7681}\texttt{·}$&nbsp; $\small\color{#8B949E}\texttt{SECURITY}$
+$$\color{#DC2626}\texttt{TSUKUYOMI} \quad \color{#6E7681}\texttt{·} \quad \color{#8B949E}\texttt{AI SYSTEMS} \quad \color{#6E7681}\texttt{·} \quad \color{#8B949E}\texttt{ASYNC BACKENDS} \quad \color{#6E7681}\texttt{·} \quad \color{#8B949E}\texttt{SECURITY}$$
 
 *“People live their lives bound by what they accept as correct and true.”* — **Itachi Uchiha**
 
 B.Tech CS (AI) undergraduate at **Parul University** (`2027` · Gujarat, India).  
-Architecting verifiable AI pipelines, headless browser engines, and hardened backends built to survive inspection.
+Building verifiable AI pipelines, headless browser engines, and hardened backends designed to hold up under inspection.
 
 [Portfolio](https://deepxkjadhav.github.io/) &nbsp;·&nbsp; [Email](mailto:deepak.s.jadhav07@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/deepak-jadhav-9aa508336/) &nbsp;·&nbsp; [GitHub](https://github.com/DeepxkJadhav)
 
 </div>
 
-<br/>
-
-$\large\sf\color{#DC2626}\texttt{01 //}\;\color{#9CA3AF}\textbf{SELECTED SYSTEMS}$
-
----
+### $\color{#DC2626}\texttt{01 //}$ Selected Systems
 
 > $\color{#DC2626}\texttt{[01]}$ &nbsp; **[`topochain`](https://github.com/DeepxkJadhav/topochain)** &nbsp;·&nbsp; *Topological Software Supply-Chain Integrity*  
 > Transforms source repositories into Tree-sitter AST call graphs and computes Vietoris-Rips persistent homology (H₀–H₂ via Ripser) fused with a PyTorch TNN to catch structural drift and malicious backdoors in under 20ms.  
@@ -59,10 +55,8 @@ $\large\sf\color{#DC2626}\texttt{01 //}\;\color{#9CA3AF}\textbf{SELECTED SYSTEMS
 > Interactive personal site built from scratch featuring a 60fps computational graph canvas, architectural case studies, and failure-boundary documentation.  
 > `React 18` &nbsp; `TypeScript` &nbsp; `Tailwind CSS` &nbsp; `Vite`
 
-<br/>
-
 <details>
-<summary>▸ <b>Archive & Supporting Systems</b> — Sentient-UI · Zero-Skills · GhostVision · EdgeSim · ExtensionOS</summary>
+<summary>▸ <b>Archive &amp; Supporting Systems</b> — Sentient-UI · Zero-Skills · GhostVision · EdgeSim · ExtensionOS</summary>
 
 <br/>
 
@@ -74,25 +68,17 @@ $\large\sf\color{#DC2626}\texttt{01 //}\;\color{#9CA3AF}\textbf{SELECTED SYSTEMS
 
 </details>
 
-<br/>
+### $\color{#DC2626}\texttt{02 //}$ Technical Arsenal
 
-$\large\sf\color{#DC2626}\texttt{02 //}\;\color{#9CA3AF}\textbf{TECHNICAL ARSENAL}$
+$\color{#DC2626}\texttt{LANGUAGES}$ &nbsp; <kbd>Python 3.11+</kbd> <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>SQL</kbd>
 
----
+$\color{#DC2626}\texttt{AI / ML}$ &nbsp; <kbd>PyTorch</kbd> <kbd>Ripser (TDA)</kbd> <kbd>OpenAI Whisper</kbd> <kbd>FAISS</kbd> <kbd>OpenCV</kbd>
 
-$\color{#DC2626}\texttt{LANGUAGES}\quad$ <kbd>Python 3.11+</kbd> <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>SQL</kbd>
+$\color{#DC2626}\texttt{BACKEND}$ &nbsp; <kbd>FastAPI</kbd> <kbd>asyncio</kbd> <kbd>ThreadPoolExecutor</kbd> <kbd>Node.js</kbd> <kbd>Chrome CDP</kbd> <kbd>SQLite WAL</kbd>
 
-$\color{#DC2626}\texttt{AI / ML}\qquad$ <kbd>PyTorch</kbd> <kbd>Ripser (TDA)</kbd> <kbd>OpenAI Whisper</kbd> <kbd>FAISS</kbd> <kbd>OpenCV</kbd>
+$\color{#DC2626}\texttt{INFRA / QA}$ &nbsp; <kbd>Docker</kbd> <kbd>pytest</kbd> <kbd>GitHub Actions</kbd> <kbd>React 18</kbd> <kbd>Three.js</kbd>
 
-$\color{#DC2626}\texttt{BACKEND}\qquad$ <kbd>FastAPI</kbd> <kbd>asyncio</kbd> <kbd>ThreadPoolExecutor</kbd> <kbd>Node.js</kbd> <kbd>Chrome CDP</kbd> <kbd>SQLite WAL</kbd>
-
-$\color{#DC2626}\texttt{INFRA / QA}\quad$ <kbd>Docker</kbd> <kbd>pytest</kbd> <kbd>GitHub Actions</kbd> <kbd>React 18</kbd> <kbd>Three.js</kbd>
-
-<br/>
-
-$\large\sf\color{#DC2626}\texttt{03 //}\;\color{#9CA3AF}\textbf{OPERATING DOSSIER}$
-
----
+### $\color{#DC2626}\texttt{03 //}$ Operating Dossier
 
 ```yaml
 operator:   Deepak Sitaram Jadhav (@DeepxkJadhav)
@@ -104,10 +90,10 @@ standards:
   - test failure paths, enforce explicit CORS & payload ceilings before shipping
 ```
 
-<br/>
-
 <div align="center">
 
-**烏** &nbsp;$\color{#6E7681}\texttt{//}$&nbsp; $\small\color{#8B949E}\texttt{QUIET CLARITY OVER LOUD COMPLEXITY}$
+**烏**
+
+$\small\color{#8B949E}\texttt{QUIET CLARITY OVER LOUD COMPLEXITY}$
 
 </div>
