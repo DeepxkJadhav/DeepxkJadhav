@@ -1,62 +1,50 @@
-```text
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⣤⡤⠶⠶⢤⣤⣄⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⡀⠀⢀⣤⣴⣤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡴⠛⠉⠁⠀⠀⠀⠀⠀⠀⠀⠉⠛⢶⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⣦⣤⡀⠀⢀⣀⣀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⡴⠛⠛⠻⣦⣾⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡞⠉⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⣤⣤⣄⣀⠈⠳⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⣷⣴⠟⠛⠛⢦⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⣿⡇⠀⠀⠀⠀⠀⠀⠀⢠⣾⣿⠿⠿⠛⠛⠻⠿⣶⣝⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⠇⣿⡇⠀⠀⠀⠀⠀⠀⠀⢸⡟⠁⠀⠀⠀⠀⠀⠀⠀⠉⠻⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡿⠀⢻⣿⡀⠀⠀⠀⠀⠀⢀⣠⣤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇⠀⠈⢿⣿⣄⡀⠀⠀⠀⣾⠰⠆⣹⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⢀⣤⣤⣀⣴⠟⠓⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣷⠀⠀⠈⠛⢿⣿⣷⡶⠂⠈⠓⠚⠁⠐⣶⣤⠀⠀⠀⠀⠀⠀⣸⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠚⠻⣦⣀⣤⣤⡀⠀⠀⠀
-⠀⠀⠀⠈⠀⠀⠘⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢹⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⡇⠀⠀⠀⠀⢠⡟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⠃⠀⠀⠁⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠔⠲⣤⡞⠛⠂⠀⠀⠀⠀⢻⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣾⣿⠇⠀⠀⠀⢠⡟⠀⠀⠀⠀⠐⠛⢳⣤⠖⠢⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠙⢦⡀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣼⣿⠏⠀⠀⢀⣴⠋⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⠷⣤⣀⠀⠀⢀⣠⣴⠿⠛⠀⣀⣤⠶⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠛⠿⠿⠶⠶⠚⠛⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-```
-
 <div align="center">
+
+$$\color{#DC2626}\texttt{TSUKUYOMI} \quad \color{#6E7681}\texttt{·} \quad \color{#8B949E}\texttt{AI / ML SYSTEMS} \quad \color{#6E7681}\texttt{·} \quad \color{#8B949E}\texttt{ASYNC BACKENDS} \quad \color{#6E7681}\texttt{·} \quad \color{#8B949E}\texttt{SECURITY}$$
 
 # Deepak Jadhav
 
-$$\color{#DC2626}\texttt{TSUKUYOMI} \quad \color{#6E7681}\texttt{·} \quad \color{#8B949E}\texttt{AI SYSTEMS} \quad \color{#6E7681}\texttt{·} \quad \color{#8B949E}\texttt{ASYNC BACKENDS} \quad \color{#6E7681}\texttt{·} \quad \color{#8B949E}\texttt{SECURITY}$$
-
-*“People live their lives bound by what they accept as correct and true.”* — **Itachi Uchiha**
-
 B.Tech CS (AI) undergraduate at **Parul University** (`2027` · Gujarat, India).  
-Building verifiable AI pipelines, headless browser engines, and hardened backends designed to hold up under inspection.
+Architecting verifiable AI pipelines, headless browser engines, and hardened backends built to survive inspection.
 
 [Portfolio](https://deepxkjadhav.github.io/) &nbsp;·&nbsp; [Email](mailto:deepak.s.jadhav07@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/deepak-jadhav-9aa508336/) &nbsp;·&nbsp; [GitHub](https://github.com/DeepxkJadhav)
 
 </div>
 
+```diff
+- focus   ::  supply-chain TDA · async speech RAG · native Chrome CDP · OSINT telemetry
+- stack   ::  Python 3.11 · PyTorch · Ripser · FastAPI · TypeScript · SQLite WAL · Docker
+- status  ::  open to 100% remote AI/ML & backend engineering roles
+```
+
 ### $\color{#DC2626}\texttt{01 //}$ Selected Systems
 
 > $\color{#DC2626}\texttt{[01]}$ &nbsp; **[`topochain`](https://github.com/DeepxkJadhav/topochain)** &nbsp;·&nbsp; *Topological Software Supply-Chain Integrity*  
 > Transforms source repositories into Tree-sitter AST call graphs and computes Vietoris-Rips persistent homology (H₀–H₂ via Ripser) fused with a PyTorch TNN to catch structural drift and malicious backdoors in under 20ms.  
-> `Python` &nbsp; `PyTorch` &nbsp; `Ripser` &nbsp; `Tree-sitter` &nbsp; `NetworkX`
+> <kbd>Python</kbd> <kbd>PyTorch</kbd> <kbd>Ripser</kbd> <kbd>Tree-sitter</kbd> <kbd>NetworkX</kbd>
 
 > $\color{#DC2626}\texttt{[02]}$ &nbsp; **[`Arachne`](https://github.com/DeepxkJadhav/Arachne)** &nbsp;·&nbsp; *Autonomous Headless Chrome CDP Engine*  
 > Terminal-first web intelligence engine driving Chrome directly over native DevTools Protocol WebSockets, hardened with private-IP SSRF guards, SQLite WAL graph persistence, and a non-root Docker runtime.  
-> `TypeScript` &nbsp; `Node.js` &nbsp; `Chrome CDP` &nbsp; `SQLite WAL` &nbsp; `Docker`
+> <kbd>TypeScript</kbd> <kbd>Node.js</kbd> <kbd>Chrome CDP</kbd> <kbd>SQLite WAL</kbd> <kbd>Docker</kbd>
 
 > $\color{#DC2626}\texttt{[03]}$ &nbsp; **[`VoxTrace`](https://github.com/DeepxkJadhav/VoxTrace)** &nbsp;·&nbsp; *Asynchronous Speech Intelligence & Vector RAG*  
 > Non-blocking transcription pipeline decoupling OpenAI Whisper into a `ThreadPoolExecutor` worker queue behind HTTP 202 job tracking (<100ms API response), FAISS cosine indexing, and durable SQLite WAL storage.  
-> `Python` &nbsp; `FastAPI` &nbsp; `Whisper` &nbsp; `FAISS` &nbsp; `pytest`
+> <kbd>Python</kbd> <kbd>FastAPI</kbd> <kbd>Whisper</kbd> <kbd>FAISS</kbd> <kbd>pytest</kbd>
 
 > $\color{#DC2626}\texttt{[04]}$ &nbsp; **[`CYPH3R`](https://github.com/DeepxkJadhav/CYPH3R)** &nbsp;·&nbsp; *Visual OSINT & Entity Correlation Platform*  
 > Open-source intelligence suite combining OpenCV facial localization, entity relationship graph analytics, explicit origin CORS, 10MB payload ceilings, and a React 18 mission control interface.  
-> `Python` &nbsp; `FastAPI` &nbsp; `OpenCV` &nbsp; `React 18` &nbsp; `pytest`
+> <kbd>Python</kbd> <kbd>FastAPI</kbd> <kbd>OpenCV</kbd> <kbd>React 18</kbd> <kbd>pytest</kbd>
 
 > $\color{#DC2626}\texttt{[05]}$ &nbsp; **[`ChronoExtension`](https://github.com/DeepxkJadhav/ChronoExtension)** &nbsp;·&nbsp; *Local-First Semantic AST History DAG*  
 > Editor evolution engine replacing linear line-diff commits with a fine-grained immutable Directed Acyclic Graph tracking semantic AST mutations in local storage.  
-> `JavaScript` &nbsp; `AST` &nbsp; `DAG` &nbsp; `Local-First`
+> <kbd>JavaScript</kbd> <kbd>AST</kbd> <kbd>DAG</kbd> <kbd>Local-First</kbd>
 
 > $\color{#DC2626}\texttt{[06]}$ &nbsp; **[`Portfolio`](https://github.com/DeepxkJadhav/Portfolio)** &nbsp;·&nbsp; *Engineering Showcase ([deepxkjadhav.github.io](https://deepxkjadhav.github.io/))*  
 > Interactive personal site built from scratch featuring a 60fps computational graph canvas, architectural case studies, and failure-boundary documentation.  
-> `React 18` &nbsp; `TypeScript` &nbsp; `Tailwind CSS` &nbsp; `Vite`
+> <kbd>React 18</kbd> <kbd>TypeScript</kbd> <kbd>Tailwind CSS</kbd> <kbd>Vite</kbd>
 
 <details>
-<summary>▸ <b>Archive &amp; Supporting Systems</b> — Sentient-UI · Zero-Skills · GhostVision · EdgeSim · ExtensionOS</summary>
+<summary><b>Archive &amp; Supporting Systems</b> — Sentient-UI · Zero-Skills · GhostVision · EdgeSim · ExtensionOS</summary>
 
 <br/>
 
@@ -78,22 +66,20 @@ $\color{#DC2626}\texttt{BACKEND}$ &nbsp; <kbd>FastAPI</kbd> <kbd>asyncio</kbd> <
 
 $\color{#DC2626}\texttt{INFRA / QA}$ &nbsp; <kbd>Docker</kbd> <kbd>pytest</kbd> <kbd>GitHub Actions</kbd> <kbd>React 18</kbd> <kbd>Three.js</kbd>
 
-### $\color{#DC2626}\texttt{03 //}$ Operating Dossier
+### $\color{#DC2626}\texttt{03 //}$ Engineering Principles
 
 ```yaml
 operator:   Deepak Sitaram Jadhav (@DeepxkJadhav)
-base:       Gujarat, India · 100% Remote Ready
+base:       Gujarat, India · 100% Remote
 role:       AI/ML Engineer · Backend / Systems Engineer
 standards:
-  - verify structure from first principles rather than trusting surface abstractions
+  - inspect implementations from first principles; reject unverified abstractions
   - decouple blocking compute behind persistent async job queues & strict bounds
-  - test failure paths, enforce explicit CORS & payload ceilings before shipping
+  - test failure paths, enforce explicit CORS & payload ceilings before release
 ```
 
 <div align="center">
 
-**烏**
-
-$\small\color{#8B949E}\texttt{QUIET CLARITY OVER LOUD COMPLEXITY}$
+$$\small\color{#DC2626}\texttt{///} \quad \color{#8B949E}\texttt{DEEPAK JADHAV} \quad \color{#6E7681}\texttt{·} \quad \color{#8B949E}\texttt{GUJARAT, INDIA}$$
 
 </div>
