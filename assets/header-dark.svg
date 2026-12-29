@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="Deepak Jadhav — Backend & AI/ML Engineer">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111820"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#21262D" stroke-width="0.6"/>
+    </pattern>
+    <linearGradient id="fade-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0.96"/>
+      <stop offset="55%" stop-color="#0D1117" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#111820" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0.5" y="0.5" width="959" height="219" rx="12" fill="url(#bg-dark)" stroke="#30363D" stroke-width="1"/>
+  <rect x="1" y="1" width="958" height="218" rx="11" fill="url(#grid-dark)"/>
+  <rect x="1" y="1" width="958" height="218" rx="11" fill="url(#fade-dark)"/>
+
+  <!-- Top subtle accent bar -->
+  <rect x="44" y="42" width="28" height="3" rx="1.5" fill="#58A6FF"/>
+
+  <!-- Left Typography Lockup -->
+  <g transform="translate(44, 0)">
+    <text x="0" y="96"
+      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="40" font-weight="700" letter-spacing="-0.8" fill="#F0F6FC">Deepak Jadhav</text>
+
+    <text x="0" y="128"
+      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="16" font-weight="400" letter-spacing="0.1" fill="#8B949E">Backend &amp; AI/ML Engineering &nbsp;·&nbsp; B.Tech CS (AI), Parul University ’27</text>
+
+    <line x1="0" y1="152" x2="460" y2="152" stroke="#21262D" stroke-width="1"/>
+
+    <g transform="translate(0, 174)">
+      <circle cx="5" cy="-4" r="3.5" fill="#3FB950"/>
+      <text x="16" y="0"
+        font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace"
+        font-size="11.5" font-weight="500" letter-spacing="0.4" fill="#8B949E">GUJARAT, INDIA &nbsp;·&nbsp; OPEN TO REMOTE INTERNSHIPS &amp; JUNIOR ROLES</text>
+    </g>
+  </g>
+
+  <!-- Right Minimalist Geometric Systems Diagram -->
+  <g transform="translate(650, 38)" opacity="0.92">
+    <rect x="0" y="0" width="266" height="144" rx="8" fill="#161B22" fill-opacity="0.7" stroke="#30363D" stroke-width="1"/>
+    <text x="16" y="24"
+      font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace"
+      font-size="10" font-weight="500" letter-spacing="1.2" fill="#6E7681">CORE FOCUS</text>
+    <line x1="16" y1="34" x2="250" y2="34" stroke="#21262D" stroke-width="1"/>
+
+    <!-- Clean 3-row architecture summary -->
+    <g transform="translate(16, 56)">
+      <rect x="0" y="-10" width="6" height="14" rx="1.5" fill="#58A6FF"/>
+      <text x="14" y="1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#E6EDF3">Applied AI &amp; ML</text>
+      <text x="234" y="1" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#8B949E">PyTorch · RAG</text>
+    </g>
+
+    <g transform="translate(16, 86)">
+      <rect x="0" y="-10" width="6" height="14" rx="1.5" fill="#3FB950"/>
+      <text x="14" y="1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#E6EDF3">Backend Systems</text>
+      <text x="234" y="1" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#8B949E">FastAPI · Async</text>
+    </g>
+
+    <g transform="translate(16, 116)">
+      <rect x="0" y="-10" width="6" height="14" rx="1.5" fill="#A371F7"/>
+      <text x="14" y="1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#E6EDF3">Security &amp; Tooling</text>
+      <text x="234" y="1" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#8B949E">TDA · CDP · CLI</text>
+    </g>
+  </g>
+</svg>
